@@ -1,0 +1,2 @@
+start e:\torch1\torch.server.exe -autostart -noupdate -testplugin e:\github\servernetwork\servernetwork\bin\x64\debug
+start e:\torch2\torch.server.exe -autostart -noupdate -testplugin e:\github\servernetwork\servernetwork\bin\x64\debug

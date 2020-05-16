@@ -1,0 +1,1 @@
+start e:\torch2\torch.server.exe -autostart -testplugin e:\github\servernetwork\servernetwork\bin\x64\debug

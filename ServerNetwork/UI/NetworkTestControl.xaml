@@ -1,0 +1,21 @@
+﻿<UserControl x:Class="ServerNetwork.UI.NetworkTestControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:ServerNetwork.UI"
+             mc:Ignorable="d" 
+             d:DesignHeight="300" d:DesignWidth="300">
+   <StackPanel>
+        <TextBox Name="IDLabel"/>
+       <Label Content="SteamID"/>
+        <TextBox Name ="TB_SteamID" Text="76561198045096439"/>
+       <TextBox Name="TB_Target"/>
+       <TextBox Name="TB_TargetIP" Text="127.0.0.1:27017"/>
+       <Button Content ="Remove Client" Click="RemoveClient_Click"/>
+       <Button Content="Redirect Client" Click="AddClient_Click"/>
+       <Button Content ="Force Replicate" Click="ForceReplicate_Click"/>
+       <Button Content="Register" Click="Register_click"></Button>
+       <Button Content="Print Debug" Click="PrintDebug_click"></Button>
+   </StackPanel>
+</UserControl>
